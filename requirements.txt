@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+langchain
+langchain-community
+langchain-groq
+chromadb
+sentence-transformers
+langchain_huggingface
+pypdf
+langchain_chroma 
+groq            # optional client; fallback to HTTP if you prefer not to install
+pdfplumber
+faiss-cpu
+reportlab
+requests
